@@ -4,6 +4,10 @@ on:
   schedule:
     - cron: "0 0 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/stats.yml"
 
 jobs:
   update-stats:
@@ -18,7 +22,7 @@ jobs:
           card: stats
           path: github-readme-stats.svg
           token: ${{ secrets.GH_PAYLOAD_TOKEN }}
-          options: username=guilhermefelipetto&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&rank_icon=default&custom_title=Development%20Analytics&exclude_repo=Prova01MLOps,projeto_aviario,MlFlow-Class
+          options: username=guilhermefelipetto&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&rank_icon=default&show=reviews&custom_title=Development%20Analytics&exclude_repo=Prova01MLOps,projeto_aviario,MlFlow-Class
 
       - name: Generate Languages Card (legacy / unused in README)
         uses: readme-tools/github-readme-stats-action@v1
