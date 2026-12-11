@@ -44,35 +44,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Show repositories visible to token
-        uses: actions/github-script@v7
-        with:
-          github-token: ${{ secrets.GH_PAYLOAD_TOKEN }}
-          script: |
-            const repos = await github.paginate(
-              github.rest.repos.listForAuthenticatedUser,
-              {
-                affiliation: "owner,collaborator,organization_member",
-                per_page: 100
-              }
-            );
-
-            console.log("================================");
-            console.log("TOTAL REPOSITORIES:", repos.length);
-            console.log("================================");
-
-            repos
-              .sort((a,b) => a.full_name.localeCompare(b.full_name))
-              .forEach(r => {
-                console.log(
-                  `${r.full_name} | private=${r.private}`
-                );
-              });
-
-      - name: Test clone YGG repository
-        run: |
-          git clone https://${{ secrets.GH_PAYLOAD_TOKEN }}@github.com/YGG-Tecnologia/ygg.web.api.git test-clone
-
       - name: Languages by contribution (metrics)
         uses: lowlighter/metrics@latest
         with:
@@ -115,5 +86,3 @@ jobs:
           plugin_languages_analysis_timeout: 300
           plugin_languages_analysis_timeout_repositories: 120
 
-          debug: yes
-          debug_flags: metrics
