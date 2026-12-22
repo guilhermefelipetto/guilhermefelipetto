@@ -48,6 +48,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Baixar imagem do metrics (com retry)
+        run: |
+          for i in 1 2 3 4 5; do
+            docker pull ghcr.io/lowlighter/metrics:v3.34-beta && exit 0
+            sleep $((i * 15))
+          done
+          exit 1
+
       - name: Languages by contribution (metrics)
         uses: lowlighter/metrics@latest
         with:
