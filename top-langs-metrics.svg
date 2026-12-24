@@ -21,14 +21,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="136.02338789817617" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="136.02338789817617" y="0" width="125.44928324530878" height="8" fill="#7355dd"/>
-                    <rect mask="url(#languages-bar)" x="261.47267114348494" y="0" width="72.93051842917721" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="334.4031895726622" y="0" width="64.84688719395253" height="8" fill="#f34b7d"/>
-                    <rect mask="url(#languages-bar)" x="399.2500767666147" y="0" width="30.22043359929821" height="8" fill="#336790"/>
-                    <rect mask="url(#languages-bar)" x="429.4705103659129" y="0" width="11.636300363476654" height="8" fill="#355570"/>
-                    <rect mask="url(#languages-bar)" x="441.10681072938957" y="0" width="10.821682087436153" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="451.9284928168258" y="0" width="8.071507183174297" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="136.3050706774737" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="136.3050706774737" y="0" width="125.52807022664398" height="8" fill="#7355dd"/>
+                    <rect mask="url(#languages-bar)" x="261.83314090411767" y="0" width="72.93528529312479" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="334.7684261972425" y="0" width="64.65831187812503" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="399.4267380753675" y="0" width="30.132552313749585" height="8" fill="#336790"/>
+                    <rect mask="url(#languages-bar)" x="429.5592903891171" y="0" width="11.602461900119993" height="8" fill="#355570"/>
+                    <rect mask="url(#languages-bar)" x="441.1617522892371" y="0" width="10.790212541159871" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="451.95196483039695" y="0" width="8.048035169603029" height="8" fill="#89e051"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -40,7 +40,7 @@
                                 Python
                             </div>
                             <small>
-                                <div>29.57%</div>
+                                <div>29.63%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -51,7 +51,7 @@
                                 TypeScript
                             </div>
                             <small>
-                                <div>15.85%</div>
+                                <div>15.86%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -62,7 +62,7 @@
                                 PLpgSQL
                             </div>
                             <small>
-                                <div>6.57%</div>
+                                <div>6.55%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -86,7 +86,7 @@
                                 C#
                             </div>
                             <small>
-                                <div>27.27%</div>
+                                <div>27.29%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -97,7 +97,7 @@
                                 C++
                             </div>
                             <small>
-                                <div>14.1%</div>
+                                <div>14.06%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -108,7 +108,7 @@
                                 GDScript
                             </div>
                             <small>
-                                <div>2.53%</div>
+                                <div>2.52%</div>
                             </small>
                         </div>
                         <div class="field language details">
